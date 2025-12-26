@@ -1,0 +1,611 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		601E6D9B2CBF4474001957D1 /* itiner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 601E6D9A2CBF4474001957D1 /* itiner.swift */; };
+		6049398E2CB896020015EC8C /* DataStruct.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6049398D2CB896010015EC8C /* DataStruct.swift */; };
+		604939902CB8A6970015EC8C /* mapa.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6049398F2CB8A6970015EC8C /* mapa.swift */; };
+		607656152CBDD9D7000AC7A7 /* API.swift in Sources */ = {isa = PBXBuildFile; fileRef = 607656142CBDD9D7000AC7A7 /* API.swift */; };
+		607656192CBDE2F4000AC7A7 /* Tela_informacao.swift in Sources */ = {isa = PBXBuildFile; fileRef = 607656182CBDE2F4000AC7A7 /* Tela_informacao.swift */; };
+		60ACB4662CB744BB00BBEE62 /* OnivasfApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60ACB4652CB744BB00BBEE62 /* OnivasfApp.swift */; };
+		60ACB4682CB744BB00BBEE62 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60ACB4672CB744BB00BBEE62 /* ContentView.swift */; };
+		60ACB46A2CB744BC00BBEE62 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 60ACB4692CB744BC00BBEE62 /* Assets.xcassets */; };
+		60ACB46D2CB744BC00BBEE62 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 60ACB46C2CB744BC00BBEE62 /* Preview Assets.xcassets */; };
+		60ACB4772CB744BC00BBEE62 /* OnivasfTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60ACB4762CB744BC00BBEE62 /* OnivasfTests.swift */; };
+		60ACB4812CB744BC00BBEE62 /* OnivasfUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60ACB4802CB744BC00BBEE62 /* OnivasfUITests.swift */; };
+		60ACB4832CB744BC00BBEE62 /* OnivasfUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60ACB4822CB744BC00BBEE62 /* OnivasfUITestsLaunchTests.swift */; };
+		60ACB4902CB74BC600BBEE62 /* Tela_rotas.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60ACB48F2CB74BC600BBEE62 /* Tela_rotas.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		60ACB4732CB744BC00BBEE62 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 60ACB45A2CB744BB00BBEE62 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 60ACB4612CB744BB00BBEE62;
+			remoteInfo = Onivasf;
+		};
+		60ACB47D2CB744BC00BBEE62 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 60ACB45A2CB744BB00BBEE62 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 60ACB4612CB744BB00BBEE62;
+			remoteInfo = Onivasf;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		601E6D9A2CBF4474001957D1 /* itiner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = itiner.swift; sourceTree = "<group>"; };
+		6049398D2CB896010015EC8C /* DataStruct.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataStruct.swift; sourceTree = "<group>"; };
+		6049398F2CB8A6970015EC8C /* mapa.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = mapa.swift; sourceTree = "<group>"; };
+		607656142CBDD9D7000AC7A7 /* API.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = API.swift; sourceTree = "<group>"; };
+		607656182CBDE2F4000AC7A7 /* Tela_informacao.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tela_informacao.swift; sourceTree = "<group>"; };
+		60ACB4622CB744BB00BBEE62 /* Onivasf.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Onivasf.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		60ACB4652CB744BB00BBEE62 /* OnivasfApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnivasfApp.swift; sourceTree = "<group>"; };
+		60ACB4672CB744BB00BBEE62 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		60ACB4692CB744BC00BBEE62 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		60ACB46C2CB744BC00BBEE62 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		60ACB4722CB744BC00BBEE62 /* OnivasfTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = OnivasfTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		60ACB4762CB744BC00BBEE62 /* OnivasfTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnivasfTests.swift; sourceTree = "<group>"; };
+		60ACB47C2CB744BC00BBEE62 /* OnivasfUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = OnivasfUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		60ACB4802CB744BC00BBEE62 /* OnivasfUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnivasfUITests.swift; sourceTree = "<group>"; };
+		60ACB4822CB744BC00BBEE62 /* OnivasfUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnivasfUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		60ACB48F2CB74BC600BBEE62 /* Tela_rotas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tela_rotas.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		60ACB45F2CB744BB00BBEE62 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		60ACB46F2CB744BC00BBEE62 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		60ACB4792CB744BC00BBEE62 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		60ACB4592CB744BB00BBEE62 = {
+			isa = PBXGroup;
+			children = (
+				60ACB4642CB744BB00BBEE62 /* Onivasf */,
+				60ACB4752CB744BC00BBEE62 /* OnivasfTests */,
+				60ACB47F2CB744BC00BBEE62 /* OnivasfUITests */,
+				60ACB4632CB744BB00BBEE62 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		60ACB4632CB744BB00BBEE62 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				60ACB4622CB744BB00BBEE62 /* Onivasf.app */,
+				60ACB4722CB744BC00BBEE62 /* OnivasfTests.xctest */,
+				60ACB47C2CB744BC00BBEE62 /* OnivasfUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		60ACB4642CB744BB00BBEE62 /* Onivasf */ = {
+			isa = PBXGroup;
+			children = (
+				60ACB4652CB744BB00BBEE62 /* OnivasfApp.swift */,
+				60ACB4672CB744BB00BBEE62 /* ContentView.swift */,
+				601E6D9A2CBF4474001957D1 /* itiner.swift */,
+				607656182CBDE2F4000AC7A7 /* Tela_informacao.swift */,
+				607656142CBDD9D7000AC7A7 /* API.swift */,
+				6049398F2CB8A6970015EC8C /* mapa.swift */,
+				6049398D2CB896010015EC8C /* DataStruct.swift */,
+				60ACB48F2CB74BC600BBEE62 /* Tela_rotas.swift */,
+				60ACB4692CB744BC00BBEE62 /* Assets.xcassets */,
+				60ACB46B2CB744BC00BBEE62 /* Preview Content */,
+			);
+			path = Onivasf;
+			sourceTree = "<group>";
+		};
+		60ACB46B2CB744BC00BBEE62 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				60ACB46C2CB744BC00BBEE62 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		60ACB4752CB744BC00BBEE62 /* OnivasfTests */ = {
+			isa = PBXGroup;
+			children = (
+				60ACB4762CB744BC00BBEE62 /* OnivasfTests.swift */,
+			);
+			path = OnivasfTests;
+			sourceTree = "<group>";
+		};
+		60ACB47F2CB744BC00BBEE62 /* OnivasfUITests */ = {
+			isa = PBXGroup;
+			children = (
+				60ACB4802CB744BC00BBEE62 /* OnivasfUITests.swift */,
+				60ACB4822CB744BC00BBEE62 /* OnivasfUITestsLaunchTests.swift */,
+			);
+			path = OnivasfUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		60ACB4612CB744BB00BBEE62 /* Onivasf */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 60ACB4862CB744BC00BBEE62 /* Build configuration list for PBXNativeTarget "Onivasf" */;
+			buildPhases = (
+				60ACB45E2CB744BB00BBEE62 /* Sources */,
+				60ACB45F2CB744BB00BBEE62 /* Frameworks */,
+				60ACB4602CB744BB00BBEE62 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Onivasf;
+			productName = Onivasf;
+			productReference = 60ACB4622CB744BB00BBEE62 /* Onivasf.app */;
+			productType = "com.apple.product-type.application";
+		};
+		60ACB4712CB744BC00BBEE62 /* OnivasfTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 60ACB4892CB744BC00BBEE62 /* Build configuration list for PBXNativeTarget "OnivasfTests" */;
+			buildPhases = (
+				60ACB46E2CB744BC00BBEE62 /* Sources */,
+				60ACB46F2CB744BC00BBEE62 /* Frameworks */,
+				60ACB4702CB744BC00BBEE62 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				60ACB4742CB744BC00BBEE62 /* PBXTargetDependency */,
+			);
+			name = OnivasfTests;
+			productName = OnivasfTests;
+			productReference = 60ACB4722CB744BC00BBEE62 /* OnivasfTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		60ACB47B2CB744BC00BBEE62 /* OnivasfUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 60ACB48C2CB744BC00BBEE62 /* Build configuration list for PBXNativeTarget "OnivasfUITests" */;
+			buildPhases = (
+				60ACB4782CB744BC00BBEE62 /* Sources */,
+				60ACB4792CB744BC00BBEE62 /* Frameworks */,
+				60ACB47A2CB744BC00BBEE62 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				60ACB47E2CB744BC00BBEE62 /* PBXTargetDependency */,
+			);
+			name = OnivasfUITests;
+			productName = OnivasfUITests;
+			productReference = 60ACB47C2CB744BC00BBEE62 /* OnivasfUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		60ACB45A2CB744BB00BBEE62 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					60ACB4612CB744BB00BBEE62 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					60ACB4712CB744BC00BBEE62 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = 60ACB4612CB744BB00BBEE62;
+					};
+					60ACB47B2CB744BC00BBEE62 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = 60ACB4612CB744BB00BBEE62;
+					};
+				};
+			};
+			buildConfigurationList = 60ACB45D2CB744BB00BBEE62 /* Build configuration list for PBXProject "Onivasf" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 60ACB4592CB744BB00BBEE62;
+			productRefGroup = 60ACB4632CB744BB00BBEE62 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				60ACB4612CB744BB00BBEE62 /* Onivasf */,
+				60ACB4712CB744BC00BBEE62 /* OnivasfTests */,
+				60ACB47B2CB744BC00BBEE62 /* OnivasfUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		60ACB4602CB744BB00BBEE62 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				60ACB46D2CB744BC00BBEE62 /* Preview Assets.xcassets in Resources */,
+				60ACB46A2CB744BC00BBEE62 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		60ACB4702CB744BC00BBEE62 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		60ACB47A2CB744BC00BBEE62 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		60ACB45E2CB744BB00BBEE62 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				60ACB4902CB74BC600BBEE62 /* Tela_rotas.swift in Sources */,
+				607656192CBDE2F4000AC7A7 /* Tela_informacao.swift in Sources */,
+				601E6D9B2CBF4474001957D1 /* itiner.swift in Sources */,
+				604939902CB8A6970015EC8C /* mapa.swift in Sources */,
+				60ACB4682CB744BB00BBEE62 /* ContentView.swift in Sources */,
+				6049398E2CB896020015EC8C /* DataStruct.swift in Sources */,
+				607656152CBDD9D7000AC7A7 /* API.swift in Sources */,
+				60ACB4662CB744BB00BBEE62 /* OnivasfApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		60ACB46E2CB744BC00BBEE62 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				60ACB4772CB744BC00BBEE62 /* OnivasfTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		60ACB4782CB744BC00BBEE62 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				60ACB4812CB744BC00BBEE62 /* OnivasfUITests.swift in Sources */,
+				60ACB4832CB744BC00BBEE62 /* OnivasfUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		60ACB4742CB744BC00BBEE62 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 60ACB4612CB744BB00BBEE62 /* Onivasf */;
+			targetProxy = 60ACB4732CB744BC00BBEE62 /* PBXContainerItemProxy */;
+		};
+		60ACB47E2CB744BC00BBEE62 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 60ACB4612CB744BB00BBEE62 /* Onivasf */;
+			targetProxy = 60ACB47D2CB744BC00BBEE62 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		60ACB4842CB744BC00BBEE62 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		60ACB4852CB744BC00BBEE62 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		60ACB4872CB744BC00BBEE62 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Onivasf/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = joaosales.Onivasf;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		60ACB4882CB744BC00BBEE62 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Onivasf/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = joaosales.Onivasf;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		60ACB48A2CB744BC00BBEE62 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = joaosales.OnivasfTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Onivasf.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Onivasf";
+			};
+			name = Debug;
+		};
+		60ACB48B2CB744BC00BBEE62 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = joaosales.OnivasfTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Onivasf.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Onivasf";
+			};
+			name = Release;
+		};
+		60ACB48D2CB744BC00BBEE62 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = joaosales.OnivasfUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Onivasf;
+			};
+			name = Debug;
+		};
+		60ACB48E2CB744BC00BBEE62 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = joaosales.OnivasfUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Onivasf;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		60ACB45D2CB744BB00BBEE62 /* Build configuration list for PBXProject "Onivasf" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				60ACB4842CB744BC00BBEE62 /* Debug */,
+				60ACB4852CB744BC00BBEE62 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		60ACB4862CB744BC00BBEE62 /* Build configuration list for PBXNativeTarget "Onivasf" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				60ACB4872CB744BC00BBEE62 /* Debug */,
+				60ACB4882CB744BC00BBEE62 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		60ACB4892CB744BC00BBEE62 /* Build configuration list for PBXNativeTarget "OnivasfTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				60ACB48A2CB744BC00BBEE62 /* Debug */,
+				60ACB48B2CB744BC00BBEE62 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		60ACB48C2CB744BC00BBEE62 /* Build configuration list for PBXNativeTarget "OnivasfUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				60ACB48D2CB744BC00BBEE62 /* Debug */,
+				60ACB48E2CB744BC00BBEE62 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 60ACB45A2CB744BB00BBEE62 /* Project object */;
+}
